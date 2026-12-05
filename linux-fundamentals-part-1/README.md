@@ -3,7 +3,7 @@
 **Room:** linux-fundamentals-part-1
 **Difficulty:** Beginner  
 **OS:** Linux
-**Time to complete:** 17 minutes  
+**Time to complete:** 15 minutes  
 **Date completed:** 5-12-2026
 
 ## TL;DR
